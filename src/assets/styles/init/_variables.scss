@@ -1,1 +1,33 @@
-// empty for now
+$white: #fff;
+$black: #070216;
+$gray: #555;
+$purple: #7d2f78;
+$green: #149721;
+$pink: #dd1969;
+$btn-pink-hover: #c7155e;
+$btn-pink-active: #b01052;
+$light-gray: #f1f0f6;
+$yellow: #f5d40e;
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;
+$bp-xxl: 1400px;
+
+:root {
+    --white: #{$white};
+    --black: #{$black};
+    --gray: #{$gray};
+    --purple: #{$purple};
+    --yellow: #{$yellow};
+    --green: #{$green};
+    --pink: #{$pink};
+    --btn-pink-hover: #{$btn-pink-hover};
+    --btn-pink-active: #{$btn-pink-active};
+    --light-gray: #{$light-gray};
+    --bp-sm: #{$bp-sm};
+    --bp-md: #{$bp-md};
+    --bp-lg: #{$bp-lg};
+    --bp-xl: #{$bp-xl};
+    --bp-xxl: #{$bp-xxl};
+}

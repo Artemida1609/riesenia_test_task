@@ -2,6 +2,11 @@
 
 @use "./solution_banner";
 @use "./solution_content";
+@use "./solution_products";
+@use "./solution_cta";
+@use "./solution_categories";
+@use "./solution_form";
+@use "./success_kosik";
 
 .l-solution {
     &__banner {

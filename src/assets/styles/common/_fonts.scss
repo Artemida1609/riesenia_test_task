@@ -1,1 +1,33 @@
 @use "./../init" as *;
+
+@font-face {
+    font-family: "Wix Madefor Display";
+    font-style: normal;
+    font-weight: 700;
+    src: url("../../fonts/wix-madefor-display-700.woff2") format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Wix Madefor Display";
+    font-style: normal;
+    font-weight: 800;
+    src: url("../../fonts/wix-madefor-display-800.woff2") format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "DM Sans";
+    font-style: normal;
+    font-weight: 400;
+    src: url("../../fonts/dm-sans-400.woff2") format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "DM Sans";
+    font-style: normal;
+    font-weight: 600;
+    src: url("../../fonts/dm-sans-600.woff2") format("woff2");
+    font-display: swap;
+}

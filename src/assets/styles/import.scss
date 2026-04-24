@@ -2,6 +2,8 @@
 
 @use "./common";
 @use "./layout";
+@use "./init/variables";
+@use "./init/mixins";
 
 @use "./pages/assignment";
 @use "./pages/solution";

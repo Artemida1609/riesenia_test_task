@@ -1,11 +1,11 @@
 import "./assets/styles/import.scss";
 import { html, render } from "lit-html";
 import { router } from "./router.js";
-import { logDataMode } from "./dataLoader.js";
+import { loadData, logDataMode } from "./dataLoader.js";
 import { renderHeader } from "./components/header.js";
 import { renderFooter } from "./components/footer.js";
 import { renderAssignmentPage } from "./pages/assignment.js";
-import { loadAndRenderSolutionPage } from "./pages/solution.js";
+import { renderSolutionPage } from "./pages/solution.js";
 
 // Log current data mode
 logDataMode();
@@ -37,9 +37,18 @@ const showSolutionPage = async () => {
     // Show loading state
     renderLayout(html`<div class="l-solution">Loading...</div>`);
 
-    // Load data and render page
-    const pageContent = await loadAndRenderSolutionPage();
-    renderLayout(pageContent);
+    try {
+        const data = await loadData();
+
+        const rerender = () => {
+            const pageContent = renderSolutionPage(data, rerender);
+            renderLayout(pageContent);
+        };
+
+        rerender();
+    } catch (error) {
+        renderLayout(html`<div class="l-solution">Error loading data: ${error.message}</div>`);
+    }
 };
 
 /**

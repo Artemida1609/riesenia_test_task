@@ -1,17 +1,42 @@
 @use "./../../init" as *;
 
 @use "./solution_cta";
+@use "./solution_products";
 
 .c-solution-content {
     display: flex;
-    gap: 0 2.4rem;
+    flex-direction: column;
+    gap: 2.4rem;
+    margin-bottom: 8rem;
+
+    @include tablet {
+        gap: 3.2rem;
+    }
+
+    @include desktop {
+        flex-direction: row;
+        align-items: flex-start;
+    }
 
     &__cta {
-        width: 64rem;
+        width: 100%;
+
+        @include desktop {
+            flex: 0 0 64rem;
+            max-width: 64rem;
+        }
     }
 
     &__products {
         flex: 1;
         min-width: 0;
+    }
+
+    &__categories {
+        margin-top: 4rem;
+
+        @include tablet {
+            margin-top: 5.6rem;
+        }
     }
 }

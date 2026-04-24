@@ -1,0 +1,72 @@
+.c-success-kosik {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    align-items: center;
+    min-width: 32rem;
+    padding: 3.2rem 4.8rem;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 1.2rem;
+    box-shadow: 0 16px 48px rgb(0 0 0 / 16%);
+    transform: translate(-50%, -50%);
+
+    &__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 6.4rem;
+        height: 6.4rem;
+        color: #fff;
+        background-color: var(--green);
+        border-radius: 50%;
+
+        &--warning {
+            color: var(--black);
+            background-color: var(--yellow);
+        }
+    }
+
+    &__title {
+        font-family: "Wix Madefor Display", sans-serif;
+        font-size: 2.4rem;
+        font-weight: 800;
+        color: var(--black);
+    }
+
+    &__message {
+        font-family: "DM Sans", sans-serif;
+        font-size: 1.6rem;
+        font-weight: 400;
+        line-height: 160%;
+        color: var(--gray);
+    }
+
+    &__button {
+        position: absolute;
+        top: 1.6rem;
+        right: 1.6rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 3.2rem;
+        height: 3.2rem;
+        cursor: pointer;
+        background-color: var(--white);
+        border: none;
+        border-radius: 0.4rem;
+        transition: background 0.2s ease;
+
+        &:hover {
+            background-color: #e0e0e0;
+        }
+    }
+
+    &--warning {
+        border: 1px solid rgb(245 212 14 / 48%);
+    }
+}
